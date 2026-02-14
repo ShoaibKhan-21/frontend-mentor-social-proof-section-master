@@ -1,0 +1,182 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    margin:0;
+    font-size: 15px;
+    padding-inline: 12vw;
+    padding-block: 10vh;
+    
+
+}
+@font-face {
+    font-family: "League Spartan";
+    src: url(https://fonts.google.com/specimen/League+Spartan);
+}
+
+.main-content{
+    width: 30rem;
+    padding-inline-end: 8rem;
+}
+.main-content p{
+
+    color:hsl(303, 10%, 53%);
+    font-weight: 400;
+}
+h1{
+    font-size: 45px;
+    font-weight: 700;
+    color:  hsl(300, 43%, 22%);
+    letter-spacing:-1.5px;
+    
+
+}
+.wrapper{
+    font-family:"League Spartan" ;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    max-inline-size: 1150px;
+    padding:2rem;
+    gap:2rem;
+    background-image: url(/images/bg-pattern-top-desktop.svg), url(/images/bg-pattern-bottom-desktop.svg);
+    background-position: top left, bottom;
+    background-repeat: no-repeat;  
+    background-size:500px, 800px;
+
+}
+
+.review-grid{
+   grid-column: span 2;
+
+}
+
+.review-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:1rem;
+    
+ 
+}
+.review-grid>*{
+   
+    background-color: hsl(300, 43%, 22%);
+    color:white;
+    border-radius: 10px;
+    padding :1rem;
+    padding-inline: 2rem;
+    height: fit-content;
+}
+.review-box-1{
+    margin-block-end:30px ;
+  
+}
+.review-box-2{
+    margin-block-start:15px ;
+    margin-block-end:15px ;
+   
+}
+.review-box-3{
+    margin-block-start:30px;
+}
+
+.profile-sec{
+    display: grid;
+    grid-template-columns: 50px auto;
+    grid-template-rows: 25px 25px;
+    column-gap: 20px;
+    
+    
+    
+}
+
+.profile-sec img{
+    height: 50px;
+    width:50px;
+    border-radius: 50%;
+    grid-row: 1;
+    grid-column: 1;
+    
+}
+.profile-name{
+    grid-column: span 1;
+    align-self:last baseline;
+    font-weight: 700;
+}
+.verified-buyer{ 
+    grid-row: 2;
+    grid-column:  2;
+    color:hsl(333, 80%, 67%);
+    
+}
+
+.rating-box{
+    display:flex;
+    flex-direction: column;
+    gap:1.5rem;
+    justify-content: center;
+}
+.rating-box>*{
+    width:25rem;
+    padding: 1rem;
+    background-color: hsl(300, 24%, 96%);
+    border-radius: 10px;    
+}
+.rating-box span{
+    color:hsl(300, 43%, 22%);
+    font-weight: 700;
+    padding-inline: 1rem;
+    
+}
+
+.rating-box-1{
+    margin-inline-start: 2rem;
+}
+.rating-box-2{
+    margin-inline-start: 4rem;
+}
+.rating-box-3{
+    margin-inline-start: 6rem;
+}
+
+@media(max-width: 500px){
+    body{
+    width: 100%;
+    margin:0;
+    font-size: 15px;
+    padding-inline: 5vw;
+    padding-block: 5vh;
+    }
+    .wrapper{
+        display: flex;
+        flex-direction: column;
+        width: 90vw;
+    }
+
+    .main-content{
+        text-align: center;
+
+    }
+    .review-grid{
+        display: flex;
+        flex-direction: column;
+        gap:1rem;
+        margin: 0;
+    }
+    .review-grid>*{
+        margin: 0;
+    }
+    .rating-box{
+        display: flex;
+        flex-direction: column;
+    }
+    .rating-box>*{
+        margin: 0;
+        max-width: 100%;
+        display: flex;
+        flex-direction:column;
+        align-items: center;
+    }
+
+}
